@@ -1,0 +1,24 @@
+{
+  "channel": "FactBlast (@factblast345)",
+  "target": "1-2 videos/day, each 5:00-6:30 min, American audience",
+  "published": [
+    {
+      "slug": "space-facts-01",
+      "title": "5 Space Facts That Sound Fake \u2014 But They're 100% True",
+      "videoId": "px3jEov578U",
+      "url": "https://youtu.be/px3jEov578U",
+      "duration": 60,
+      "privacy": "unlisted",
+      "note": "First test video, 60s \u2014 does NOT count toward the daily 5+ min target"
+    },
+    {
+      "slug": "ocean-facts-02",
+      "title": "12 Ocean Facts That Sound Fake (But Are 100% Real)",
+      "videoId": "Tk-kYR5HHCE",
+      "url": "https://youtu.be/Tk-kYR5HHCE",
+      "duration": 368,
+      "privacy": "public",
+      "date": "2026-12-10T15:16:22.403547+06:00"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "pipeline-test",
+  "title": "Pipeline Test",
+  "thumbnailText": "PIPELINE TEST",
+  "description": "Internal pipeline test.",
+  "tags": ["test"],
+  "privacy": "private",
+  "segments": [
+    {
+      "narration": "This is a pipeline test. Sound and video are being stitched together right now.",
+      "onscreen": "PIPELINE TEST",
+      "keywords": ["test"]
+    },
+    {
+      "narration": "If you can see this video, the build works. Next stop, a real episode.",
+      "onscreen": "IT WORKS",
+      "keywords": ["test two"]
+    }
+  ]
+}

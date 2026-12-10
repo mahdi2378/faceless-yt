@@ -1,0 +1,4 @@
+file '/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/audio/seg-01.mp3'
+file '/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/silence-gap.mp3'
+file '/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/audio/seg-02.mp3'
+file '/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/silence-tail.mp3'

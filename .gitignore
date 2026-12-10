@@ -1,0 +1,24 @@
+# Secrets — NEVER commit (YouTube/Google credentials)
+client_secret.json
+token.json
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+
+# Rendered media — rebuilt locally by build.mjs, too large for git
+episodes/*/final.mp4
+episodes/*/video.mp4
+episodes/*/reel.mp4
+episodes/*/pad.wav
+episodes/*/clips/
+episodes/*/audio/
+episodes/*/visual/
+*.wav
+output/
+
+# Live Instagram configs (contain real tokens)
+instagram-auto.json
+instagram.json
+instagram-config.json

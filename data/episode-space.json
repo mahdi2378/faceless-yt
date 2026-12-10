@@ -1,0 +1,60 @@
+{
+  "slug": "space-facts-01",
+  "title": "5 Space Facts That Sound Fake (But Are 100% Real)",
+  "thumbnailText": "5 SPACE FACTS THAT SOUND FAKE",
+  "description": "These five space facts sound completely made up — but every single one of them is real.\n\nFrom a day on Venus that's longer than its year, to neutron stars so dense a teaspoon weighs billions of tons — this is your quick dose of mind-blowing space science.\n\nWhich fact surprised you the most? Let me know in the comments.\n\n#space #facts #science #universe #astronomy",
+  "tags": [
+    "space facts",
+    "mind blowing facts",
+    "space science",
+    "universe facts",
+    "astronomy facts",
+    "did you know",
+    "venus facts",
+    "neutron star",
+    "science facts",
+    "space documentary"
+  ],
+  "privacy": "unlisted",
+  "visualSource": "nasa",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+6%",
+  "segments": [
+    {
+      "narration": "These five space facts sound completely fake. But every single one of them is true.",
+      "onscreen": "5 FACTS THAT SOUND FAKE",
+      "keywords": ["stars galaxy space"]
+    },
+    {
+      "narration": "A day on Venus is longer than its year. Venus spins so slowly that one rotation takes two hundred and forty-three Earth days, while a full orbit around the Sun takes just two hundred and twenty-five.",
+      "onscreen": "VENUS: DAY > YEAR",
+      "keywords": ["venus"]
+    },
+    {
+      "narration": "There are more stars in the universe than grains of sand on every beach on Earth. Some estimates put the number at two hundred sextillion, a two followed by twenty-three zeros.",
+      "onscreen": "MORE STARS THAN SAND",
+      "keywords": ["star cluster"]
+    },
+    {
+      "narration": "Space is completely silent. Sound needs something to travel through, like air or water, and the vacuum of space has neither, so a cosmic explosion makes no sound at all.",
+      "onscreen": "SPACE MAKES NO SOUND",
+      "keywords": ["EVA spacewalk"]
+    },
+    {
+      "narration": "If you folded a piece of paper forty-two times, it would reach the Moon. Every fold doubles the thickness, and two to the power of forty-two is over four trillion.",
+      "onscreen": "FOLD PAPER 42 TIMES",
+      "keywords": ["paper folding origami"],
+      "source": "openverse"
+    },
+    {
+      "narration": "A single teaspoon of neutron star material would weigh about six billion tons, more than every car on Earth combined.",
+      "onscreen": "1 TSP = 6 BILLION TONS",
+      "keywords": ["neutron star"]
+    },
+    {
+      "narration": "So, which of these facts broke your brain? Tell me in the comments, and subscribe for one more universe-bending fact every day.",
+      "onscreen": "WHICH ONE BROKE YOUR BRAIN?",
+      "keywords": ["earth from space"]
+    }
+  ]
+}

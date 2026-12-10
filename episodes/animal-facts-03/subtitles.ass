@@ -1,0 +1,234 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Droid Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,3,1,2,90,90,66,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.88,Default,,0,0,0,,Animals are far weirder than most
+Dialogue: 0,0:00:01.89,0:00:02.80,Default,,0,0,0,,people realize.
+Dialogue: 0,0:00:03.13,0:00:04.69,Default,,0,0,0,,These twelve facts sound completely
+Dialogue: 0,0:00:04.70,0:00:06.47,Default,,0,0,0,,made up like they came from a drunk
+Dialogue: 0,0:00:06.48,0:00:07.75,Default,,0,0,0,,uncle at a family cookout.
+Dialogue: 0,0:00:08.09,0:00:09.31,Default,,0,0,0,,But every single one has been
+Dialogue: 0,0:00:09.33,0:00:10.32,Default,,0,0,0,,checked by science.
+Dialogue: 0,0:00:10.66,0:00:12.37,Default,,0,0,0,,And number six involves cows having
+Dialogue: 0,0:00:12.38,0:00:13.74,Default,,0,0,0,,something you definitely have too
+Dialogue: 0,0:00:14.04,0:00:14.71,Default,,0,0,0,,best friends.
+Dialogue: 0,0:00:15.62,0:00:16.16,Default,,0,0,0,,Fact one.
+Dialogue: 0,0:00:16.50,0:00:18.57,Default,,0,0,0,,An octopus has three hearts and two
+Dialogue: 0,0:00:18.59,0:00:20.05,Default,,0,0,0,,of them actually stop beating when
+Dialogue: 0,0:00:20.06,0:00:20.66,Default,,0,0,0,,it swims.
+Dialogue: 0,0:00:21.00,0:00:22.57,Default,,0,0,0,,One main heart pumps blood around
+Dialogue: 0,0:00:22.58,0:00:24.31,Default,,0,0,0,,the body while two smaller hearts
+Dialogue: 0,0:00:24.32,0:00:25.72,Default,,0,0,0,,push oxygen-poor blood through the
+Dialogue: 0,0:00:25.73,0:00:26.16,Default,,0,0,0,,gills.
+Dialogue: 0,0:00:26.50,0:00:28.27,Default,,0,0,0,,That is one reason octopuses prefer
+Dialogue: 0,0:00:28.28,0:00:29.88,Default,,0,0,0,,crawling along the seafloor instead
+Dialogue: 0,0:00:29.89,0:00:30.35,Default,,0,0,0,,of swimming.
+Dialogue: 0,0:00:30.70,0:00:32.41,Default,,0,0,0,,Their blood is also blue because it
+Dialogue: 0,0:00:32.42,0:00:34.26,Default,,0,0,0,,carries oxygen using copper instead
+Dialogue: 0,0:00:34.27,0:00:34.73,Default,,0,0,0,,of iron.
+Dialogue: 0,0:00:35.07,0:00:37.01,Default,,0,0,0,,Each arm also has its own cluster of
+Dialogue: 0,0:00:37.01,0:00:38.87,Default,,0,0,0,,nerve cells helping it taste and
+Dialogue: 0,0:00:38.88,0:00:40.10,Default,,0,0,0,,feel whatever it grabs.
+Dialogue: 0,0:00:41.00,0:00:41.59,Default,,0,0,0,,Fact two.
+Dialogue: 0,0:00:41.93,0:00:43.22,Default,,0,0,0,,Wombats poop in cubes.
+Dialogue: 0,0:00:43.56,0:00:45.30,Default,,0,0,0,,Actual neat little cubes.
+Dialogue: 0,0:00:45.65,0:00:47.10,Default,,0,0,0,,Researchers found that different
+Dialogue: 0,0:00:47.11,0:00:48.83,Default,,0,0,0,,sections of a wombat's intestine
+Dialogue: 0,0:00:48.84,0:00:50.88,Default,,0,0,0,,stretch by different amounts slowly
+Dialogue: 0,0:00:50.89,0:00:52.66,Default,,0,0,0,,shaping waste into squared corners
+Dialogue: 0,0:00:52.67,0:00:53.69,Default,,0,0,0,,over many days.
+Dialogue: 0,0:00:54.03,0:00:55.69,Default,,0,0,0,,Wombats stack these cubes to mark
+Dialogue: 0,0:00:55.71,0:00:57.51,Default,,0,0,0,,territory and communicate with other
+Dialogue: 0,0:00:57.52,0:00:58.11,Default,,0,0,0,,wombats.
+Dialogue: 0,0:00:58.45,0:01:00.38,Default,,0,0,0,,Most importantly cubes do not roll
+Dialogue: 0,0:01:00.39,0:01:00.68,Default,,0,0,0,,away.
+Dialogue: 0,0:01:01.02,0:01:02.89,Default,,0,0,0,,Evolution basically invented tiny
+Dialogue: 0,0:01:02.90,0:01:03.74,Default,,0,0,0,,building blocks.
+Dialogue: 0,0:01:04.08,0:01:05.69,Default,,0,0,0,,A wombat can leave around a hundred
+Dialogue: 0,0:01:05.71,0:01:07.06,Default,,0,0,0,,of these cubes in a single night
+Dialogue: 0,0:01:07.38,0:01:09.10,Default,,0,0,0,,stacking markers like tiny bricks.
+Dialogue: 0,0:01:09.99,0:01:10.60,Default,,0,0,0,,Fact three.
+Dialogue: 0,0:01:10.94,0:01:12.55,Default,,0,0,0,,Koalas have fingerprints almost
+Dialogue: 0,0:01:12.56,0:01:13.57,Default,,0,0,0,,identical to yours.
+Dialogue: 0,0:01:13.91,0:01:15.93,Default,,0,0,0,,Under a microscope koala prints are
+Dialogue: 0,0:01:15.94,0:01:17.84,Default,,0,0,0,,so similar to human prints that even
+Dialogue: 0,0:01:17.85,0:01:19.50,Default,,0,0,0,,trained scientists can struggle to
+Dialogue: 0,0:01:19.50,0:01:20.21,Default,,0,0,0,,tell them apart.
+Dialogue: 0,0:01:20.55,0:01:22.38,Default,,0,0,0,,Koalas climb trees gripping bark all
+Dialogue: 0,0:01:22.39,0:01:24.20,Default,,0,0,0,,day and they have prints on multiple
+Dialogue: 0,0:01:24.21,0:01:25.12,Default,,0,0,0,,fingers like us.
+Dialogue: 0,0:01:25.46,0:01:27.43,Default,,0,0,0,,In a funny hypothetical a koala
+Dialogue: 0,0:01:27.44,0:01:28.83,Default,,0,0,0,,wandering through a crime scene
+Dialogue: 0,0:01:28.85,0:01:29.96,Default,,0,0,0,,could leave prints that look
+Dialogue: 0,0:01:29.97,0:01:30.96,Default,,0,0,0,,disturbingly human.
+Dialogue: 0,0:01:31.31,0:01:33.11,Default,,0,0,0,,Koalas even have two thumbs on each
+Dialogue: 0,0:01:33.12,0:01:35.20,Default,,0,0,0,,front paw perfect tools for gripping
+Dialogue: 0,0:01:35.21,0:01:36.05,Default,,0,0,0,,bark while climbing.
+Dialogue: 0,0:01:36.94,0:01:37.58,Default,,0,0,0,,Fact four.
+Dialogue: 0,0:01:37.92,0:01:39.64,Default,,0,0,0,,Reindeer eyes literally change color
+Dialogue: 0,0:01:39.66,0:01:40.43,Default,,0,0,0,,with the seasons.
+Dialogue: 0,0:01:40.78,0:01:42.51,Default,,0,0,0,,In summer the reflective layer
+Dialogue: 0,0:01:42.52,0:01:44.20,Default,,0,0,0,,behind the retina appears gold
+Dialogue: 0,0:01:44.55,0:01:46.26,Default,,0,0,0,,reflecting maximum light during long
+Dialogue: 0,0:01:46.27,0:01:46.98,Default,,0,0,0,,Arctic days.
+Dialogue: 0,0:01:47.32,0:01:49.21,Default,,0,0,0,,In winter darkness it shifts to blue
+Dialogue: 0,0:01:49.43,0:01:51.00,Default,,0,0,0,,scattering more available light and
+Dialogue: 0,0:01:51.01,0:01:52.72,Default,,0,0,0,,helping reindeer see when daylight
+Dialogue: 0,0:01:52.73,0:01:53.68,Default,,0,0,0,,almost vanishes.
+Dialogue: 0,0:01:54.02,0:01:56.02,Default,,0,0,0,,The tradeoff is blurrier vision but
+Dialogue: 0,0:01:56.04,0:01:57.86,Default,,0,0,0,,in polar night seeing anything at
+Dialogue: 0,0:01:57.85,0:01:59.04,Default,,0,0,0,,all beats seeing nothing.
+Dialogue: 0,0:01:59.39,0:02:01.35,Default,,0,0,0,,Their North American cousins caribou
+Dialogue: 0,0:02:01.68,0:02:03.08,Default,,0,0,0,,use the same seasonal eye trick
+Dialogue: 0,0:02:03.09,0:02:03.96,Default,,0,0,0,,under the polar night.
+Dialogue: 0,0:02:04.87,0:02:05.58,Default,,0,0,0,,Fact five.
+Dialogue: 0,0:02:05.92,0:02:07.37,Default,,0,0,0,,Sea otters hold hands while they
+Dialogue: 0,0:02:07.39,0:02:08.99,Default,,0,0,0,,sleep so they never drift apart.
+Dialogue: 0,0:02:09.33,0:02:10.95,Default,,0,0,0,,Floating on their backs mothers and
+Dialogue: 0,0:02:10.96,0:02:13.34,Default,,0,0,0,,pups or sometimes whole groups join
+Dialogue: 0,0:02:13.35,0:02:14.93,Default,,0,0,0,,paws to stay together in the current.
+Dialogue: 0,0:02:15.27,0:02:17.14,Default,,0,0,0,,Otters also wrap themselves in kelp
+Dialogue: 0,0:02:17.15,0:02:18.11,Default,,0,0,0,,like a blanket anchor.
+Dialogue: 0,0:02:18.45,0:02:20.35,Default,,0,0,0,,And they are tool users an otter may
+Dialogue: 0,0:02:20.36,0:02:21.71,Default,,0,0,0,,keep a favorite rock to hammer
+Dialogue: 0,0:02:21.73,0:02:23.46,Default,,0,0,0,,shellfish open carrying it in a
+Dialogue: 0,0:02:23.44,0:02:24.44,Default,,0,0,0,,pouch under its arm.
+Dialogue: 0,0:02:24.78,0:02:26.41,Default,,0,0,0,,Their fur is so thick that a single
+Dialogue: 0,0:02:26.42,0:02:27.82,Default,,0,0,0,,square inch can hold roughly a
+Dialogue: 0,0:02:27.79,0:02:28.56,Default,,0,0,0,,million hairs.
+Dialogue: 0,0:02:29.46,0:02:30.27,Default,,0,0,0,,Fact six.
+Dialogue: 0,0:02:30.61,0:02:32.02,Default,,0,0,0,,Cows have best friends and
+Dialogue: 0,0:02:32.03,0:02:33.17,Default,,0,0,0,,scientists can measure the
+Dialogue: 0,0:02:33.17,0:02:33.65,Default,,0,0,0,,friendship.
+Dialogue: 0,0:02:34.00,0:02:35.79,Default,,0,0,0,,Studies found that cows form close
+Dialogue: 0,0:02:35.80,0:02:37.73,Default,,0,0,0,,bonds with preferred companions and
+Dialogue: 0,0:02:37.75,0:02:39.30,Default,,0,0,0,,their heart rates drop and stress
+Dialogue: 0,0:02:39.31,0:02:40.86,Default,,0,0,0,,levels ease when a favorite cow is
+Dialogue: 0,0:02:40.87,0:02:41.37,Default,,0,0,0,,nearby.
+Dialogue: 0,0:02:41.71,0:02:43.88,Default,,0,0,0,,Separating bonded cows raises stress.
+Dialogue: 0,0:02:44.22,0:02:45.75,Default,,0,0,0,,Farmers have even noticed cows
+Dialogue: 0,0:02:45.77,0:02:47.24,Default,,0,0,0,,standing closer to their chosen
+Dialogue: 0,0:02:47.25,0:02:48.04,Default,,0,0,0,,friends in the herd.
+Dialogue: 0,0:02:48.38,0:02:49.88,Default,,0,0,0,,Bovine social life is real.
+Dialogue: 0,0:02:50.22,0:02:51.80,Default,,0,0,0,,That is why moving just one cow away
+Dialogue: 0,0:02:51.81,0:02:53.05,Default,,0,0,0,,from its friends can upset the
+Dialogue: 0,0:02:53.06,0:02:54.16,Default,,0,0,0,,routine of the whole herd.
+Dialogue: 0,0:02:55.06,0:02:55.77,Default,,0,0,0,,Fact seven.
+Dialogue: 0,0:02:56.11,0:02:57.44,Default,,0,0,0,,Hippos sweat pink sunscreen.
+Dialogue: 0,0:02:57.78,0:02:59.47,Default,,0,0,0,,A hippopotamus does not really sweat
+Dialogue: 0,0:02:59.48,0:03:01.18,Default,,0,0,0,,like you do glands in its skin
+Dialogue: 0,0:03:01.19,0:03:02.61,Default,,0,0,0,,release a reddish-pink secretion
+Dialogue: 0,0:03:02.62,0:03:04.02,Default,,0,0,0,,sometimes called blood sweat.
+Dialogue: 0,0:03:04.36,0:03:05.18,Default,,0,0,0,,It is not blood.
+Dialogue: 0,0:03:05.52,0:03:07.52,Default,,0,0,0,,The fluid contains natural compounds
+Dialogue: 0,0:03:07.53,0:03:09.22,Default,,0,0,0,,that absorb ultraviolet light and
+Dialogue: 0,0:03:09.23,0:03:11.24,Default,,0,0,0,,fight bacteria acting like built-in
+Dialogue: 0,0:03:11.25,0:03:11.74,Default,,0,0,0,,sunscreen.
+Dialogue: 0,0:03:12.09,0:03:13.60,Default,,0,0,0,,It helps protect a nearly hairless
+Dialogue: 0,0:03:13.61,0:03:15.28,Default,,0,0,0,,four-thousand-pound animal baking
+Dialogue: 0,0:03:15.29,0:03:16.34,Default,,0,0,0,,under the African sun.
+Dialogue: 0,0:03:16.69,0:03:18.22,Default,,0,0,0,,Hippos release the most of this pink
+Dialogue: 0,0:03:18.23,0:03:19.54,Default,,0,0,0,,fluid when they climb out of the
+Dialogue: 0,0:03:19.55,0:03:21.32,Default,,0,0,0,,water to bask in strong sunshine.
+Dialogue: 0,0:03:22.20,0:03:22.77,Default,,0,0,0,,Fact eight.
+Dialogue: 0,0:03:23.10,0:03:25.07,Default,,0,0,0,,Crows remember human faces for years
+Dialogue: 0,0:03:25.26,0:03:26.59,Default,,0,0,0,,and they teach their babies about
+Dialogue: 0,0:03:26.61,0:03:26.76,Default,,0,0,0,,you.
+Dialogue: 0,0:03:27.10,0:03:29.01,Default,,0,0,0,,In experiments researchers wearing
+Dialogue: 0,0:03:29.02,0:03:30.96,Default,,0,0,0,,masks caught crows and those birds
+Dialogue: 0,0:03:30.97,0:03:32.42,Default,,0,0,0,,later scolded people wearing the
+Dialogue: 0,0:03:32.42,0:03:34.07,Default,,0,0,0,,same mask long after the capture
+Dialogue: 0,0:03:34.08,0:03:34.37,Default,,0,0,0,,ended.
+Dialogue: 0,0:03:34.71,0:03:36.19,Default,,0,0,0,,Crows rewarded with food remembered
+Dialogue: 0,0:03:36.21,0:03:37.38,Default,,0,0,0,,the kind mask too.
+Dialogue: 0,0:03:37.73,0:03:39.38,Default,,0,0,0,,A crow can hold a grudge against a
+Dialogue: 0,0:03:39.34,0:03:41.10,Default,,0,0,0,,specific face for years and its
+Dialogue: 0,0:03:41.11,0:03:42.30,Default,,0,0,0,,offspring learn the lesson.
+Dialogue: 0,0:03:42.64,0:03:44.63,Default,,0,0,0,,Some crows also drop hard nuts onto
+Dialogue: 0,0:03:44.64,0:03:46.81,Default,,0,0,0,,roads let cars crack them open then
+Dialogue: 0,0:03:46.82,0:03:48.30,Default,,0,0,0,,swoop down when traffic stops.
+Dialogue: 0,0:03:49.19,0:03:49.79,Default,,0,0,0,,Fact nine.
+Dialogue: 0,0:03:50.13,0:03:52.17,Default,,0,0,0,,Axolotls can regrow entire body
+Dialogue: 0,0:03:52.19,0:03:54.23,Default,,0,0,0,,parts including parts of the brain
+Dialogue: 0,0:03:54.24,0:03:54.67,Default,,0,0,0,,and heart.
+Dialogue: 0,0:03:55.02,0:03:56.53,Default,,0,0,0,,This Mexican salamander can
+Dialogue: 0,0:03:56.54,0:03:59.57,Default,,0,0,0,,regenerate limbs spinal cord jaw and
+Dialogue: 0,0:03:59.58,0:04:01.71,Default,,0,0,0,,organs without ugly scars rebuilding
+Dialogue: 0,0:04:01.73,0:04:03.05,Default,,0,0,0,,the tissue almost perfectly.
+Dialogue: 0,0:04:03.39,0:04:04.91,Default,,0,0,0,,It also keeps its feathery larval
+Dialogue: 0,0:04:04.92,0:04:06.64,Default,,0,0,0,,gills for life a trait called
+Dialogue: 0,0:04:06.65,0:04:07.22,Default,,0,0,0,,neoteny.
+Dialogue: 0,0:04:07.56,0:04:09.57,Default,,0,0,0,,Scientists study axolotls hoping to
+Dialogue: 0,0:04:09.56,0:04:11.29,Default,,0,0,0,,understand regeneration that humans
+Dialogue: 0,0:04:11.30,0:04:12.35,Default,,0,0,0,,sadly cannot do.
+Dialogue: 0,0:04:12.69,0:04:14.63,Default,,0,0,0,,Unlike human healing an axolotl
+Dialogue: 0,0:04:14.64,0:04:16.48,Default,,0,0,0,,rebuilds the tissue almost perfectly
+Dialogue: 0,0:04:16.74,0:04:18.02,Default,,0,0,0,,without a thick scar getting in the
+Dialogue: 0,0:04:18.03,0:04:18.27,Default,,0,0,0,,way.
+Dialogue: 0,0:04:19.16,0:04:19.75,Default,,0,0,0,,Fact ten.
+Dialogue: 0,0:04:20.09,0:04:21.62,Default,,0,0,0,,Flamingos are not born pink.
+Dialogue: 0,0:04:21.97,0:04:23.56,Default,,0,0,0,,Chicks hatch covered in grey or
+Dialogue: 0,0:04:23.57,0:04:24.10,Default,,0,0,0,,white down.
+Dialogue: 0,0:04:24.44,0:04:25.80,Default,,0,0,0,,They gradually turn pink from
+Dialogue: 0,0:04:25.81,0:04:27.60,Default,,0,0,0,,carotenoid pigments in algae and
+Dialogue: 0,0:04:27.62,0:04:29.63,Default,,0,0,0,,small crustaceans they eat broken
+Dialogue: 0,0:04:29.64,0:04:31.28,Default,,0,0,0,,down by enzymes in their bodies.
+Dialogue: 0,0:04:31.62,0:04:33.30,Default,,0,0,0,,A flamingo losing access to that
+Dialogue: 0,0:04:33.31,0:04:35.20,Default,,0,0,0,,food can actually fade toward white.
+Dialogue: 0,0:04:35.54,0:04:37.11,Default,,0,0,0,,A group of flamingos is called a
+Dialogue: 0,0:04:37.07,0:04:39.00,Default,,0,0,0,,flamboyance which might be the best
+Dialogue: 0,0:04:39.02,0:04:40.58,Default,,0,0,0,,animal group name ever invented.
+Dialogue: 0,0:04:40.92,0:04:42.76,Default,,0,0,0,,For the first weeks of life flamingo
+Dialogue: 0,0:04:42.77,0:04:44.41,Default,,0,0,0,,parents feed their chicks a rich red
+Dialogue: 0,0:04:44.42,0:04:45.72,Default,,0,0,0,,milk made in their own throats.
+Dialogue: 0,0:04:46.61,0:04:47.30,Default,,0,0,0,,Fact eleven.
+Dialogue: 0,0:04:47.64,0:04:48.78,Default,,0,0,0,,Pigeons can tell the difference
+Dialogue: 0,0:04:48.79,0:04:51.00,Default,,0,0,0,,between Monet and Picasso paintings.
+Dialogue: 0,0:04:51.34,0:04:53.24,Default,,0,0,0,,In classic experiments pigeons were
+Dialogue: 0,0:04:53.25,0:04:54.33,Default,,0,0,0,,trained to peck when shown
+Dialogue: 0,0:04:54.35,0:04:56.00,Default,,0,0,0,,Impressionist paintings and not when
+Dialogue: 0,0:04:56.01,0:04:57.00,Default,,0,0,0,,shown Cubist ones.
+Dialogue: 0,0:04:57.34,0:04:59.16,Default,,0,0,0,,Then shown paintings they had never
+Dialogue: 0,0:04:59.17,0:05:01.15,Default,,0,0,0,,seen before the pigeons still sorted
+Dialogue: 0,0:05:01.16,0:05:02.35,Default,,0,0,0,,them by style correctly.
+Dialogue: 0,0:05:02.70,0:05:04.18,Default,,0,0,0,,Scientists think the birds learned
+Dialogue: 0,0:05:04.19,0:05:05.94,Default,,0,0,0,,visual features like color patterns
+Dialogue: 0,0:05:05.95,0:05:07.91,Default,,0,0,0,,and shapes not just memorizing
+Dialogue: 0,0:05:07.92,0:05:08.97,Default,,0,0,0,,individual pictures.
+Dialogue: 0,0:05:09.31,0:05:10.89,Default,,0,0,0,,In other tests pigeons learned to
+Dialogue: 0,0:05:10.88,0:05:12.74,Default,,0,0,0,,distinguish photographs of places
+Dialogue: 0,0:05:12.91,0:05:14.64,Default,,0,0,0,,and even individual human faces.
+Dialogue: 0,0:05:15.53,0:05:16.21,Default,,0,0,0,,Fact twelve.
+Dialogue: 0,0:05:16.55,0:05:18.15,Default,,0,0,0,,Sloths can rotate their heads up to
+Dialogue: 0,0:05:18.15,0:05:19.62,Default,,0,0,0,,two hundred seventy degrees.
+Dialogue: 0,0:05:19.96,0:05:21.85,Default,,0,0,0,,Most mammals including humans and
+Dialogue: 0,0:05:21.86,0:05:23.68,Default,,0,0,0,,giraffes have seven neck vertebrae.
+Dialogue: 0,0:05:24.03,0:05:25.67,Default,,0,0,0,,Sloths break that rule with extra
+Dialogue: 0,0:05:25.68,0:05:27.71,Default,,0,0,0,,vertebrae up to nine in some species
+Dialogue: 0,0:05:27.92,0:05:29.25,Default,,0,0,0,,giving them owl-like head turning.
+Dialogue: 0,0:05:29.59,0:05:31.00,Default,,0,0,0,,It helps them scan for predators
+Dialogue: 0,0:05:31.01,0:05:32.08,Default,,0,0,0,,without wasting energy.
+Dialogue: 0,0:05:32.42,0:05:34.17,Default,,0,0,0,,Their fur also grows an entire
+Dialogue: 0,0:05:34.18,0:05:35.99,Default,,0,0,0,,ecosystem of algae and moths they
+Dialogue: 0,0:05:36.00,0:05:36.60,Default,,0,0,0,,help feed.
+Dialogue: 0,0:05:36.94,0:05:39.07,Default,,0,0,0,,Being slow is not laziness here it
+Dialogue: 0,0:05:39.05,0:05:40.84,Default,,0,0,0,,secretly saves precious energy on a
+Dialogue: 0,0:05:40.85,0:05:42.87,Default,,0,0,0,,diet of tough low-calorie leaves.
+Dialogue: 0,0:05:43.77,0:05:45.14,Default,,0,0,0,,So which of these twelve facts made
+Dialogue: 0,0:05:45.15,0:05:47.59,Default,,0,0,0,,you stop and say wait seriously?
+Dialogue: 0,0:05:47.93,0:05:50.12,Default,,0,0,0,,The cube poop the three hearts or
+Dialogue: 0,0:05:50.13,0:05:51.33,Default,,0,0,0,,cows having best friends?
+Dialogue: 0,0:05:51.67,0:05:53.45,Default,,0,0,0,,Tell me in the comments subscribe to
+Dialogue: 0,0:05:53.44,0:05:55.44,Default,,0,0,0,,FactBlast and come back tomorrow for
+Dialogue: 0,0:05:55.45,0:05:57.06,Default,,0,0,0,,more facts that sound completely
+Dialogue: 0,0:05:57.07,0:05:58.95,Default,,0,0,0,,made up because around here the
+Dialogue: 0,0:05:58.97,0:06:00.36,Default,,0,0,0,,truth is always stranger.

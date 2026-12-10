@@ -1,0 +1,239 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Droid Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,3,1,2,90,90,66,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.69,Default,,0,0,0,,The ocean covers more than seventy
+Dialogue: 0,0:00:01.70,0:00:03.68,Default,,0,0,0,,percent of our planet yet scientists
+Dialogue: 0,0:00:03.69,0:00:05.24,Default,,0,0,0,,say most of it is still unseen.
+Dialogue: 0,0:00:05.58,0:00:07.00,Default,,0,0,0,,These twelve ocean facts sound
+Dialogue: 0,0:00:07.01,0:00:08.94,Default,,0,0,0,,impossible but every one is backed
+Dialogue: 0,0:00:08.95,0:00:10.02,Default,,0,0,0,,by real research.
+Dialogue: 0,0:00:10.36,0:00:12.07,Default,,0,0,0,,And one of them involves a waterfall
+Dialogue: 0,0:00:12.09,0:00:13.65,Default,,0,0,0,,hiding underwater that is thousands
+Dialogue: 0,0:00:13.67,0:00:14.40,Default,,0,0,0,,of meters tall.
+Dialogue: 0,0:00:15.30,0:00:15.85,Default,,0,0,0,,Fact one.
+Dialogue: 0,0:00:16.19,0:00:17.80,Default,,0,0,0,,About half of the oxygen you breathe
+Dialogue: 0,0:00:17.81,0:00:18.63,Default,,0,0,0,,comes from the ocean.
+Dialogue: 0,0:00:18.97,0:00:20.68,Default,,0,0,0,,Microscopic drifting organisms
+Dialogue: 0,0:00:20.69,0:00:22.36,Default,,0,0,0,,called phytoplankton float near the
+Dialogue: 0,0:00:22.35,0:00:23.85,Default,,0,0,0,,surface and use sunlight to
+Dialogue: 0,0:00:23.86,0:00:25.94,Default,,0,0,0,,photosynthesize just like plants on
+Dialogue: 0,0:00:25.95,0:00:26.32,Default,,0,0,0,,land.
+Dialogue: 0,0:00:26.66,0:00:28.57,Default,,0,0,0,,NOAA estimates ocean photosynthesis
+Dialogue: 0,0:00:28.58,0:00:30.29,Default,,0,0,0,,produces roughly fifty percent of
+Dialogue: 0,0:00:30.30,0:00:31.06,Default,,0,0,0,,Earth's oxygen.
+Dialogue: 0,0:00:31.40,0:00:32.98,Default,,0,0,0,,They are invisible to you yet they
+Dialogue: 0,0:00:32.99,0:00:34.50,Default,,0,0,0,,quietly help fill every breath you
+Dialogue: 0,0:00:34.51,0:00:35.92,Default,,0,0,0,,take every single day.
+Dialogue: 0,0:00:36.26,0:00:37.80,Default,,0,0,0,,Every breath you take is partly
+Dialogue: 0,0:00:37.81,0:00:39.49,Default,,0,0,0,,thanks to trillions of tiny ocean
+Dialogue: 0,0:00:39.50,0:00:40.93,Default,,0,0,0,,drifters working above your head.
+Dialogue: 0,0:00:41.82,0:00:42.41,Default,,0,0,0,,Fact two.
+Dialogue: 0,0:00:42.75,0:00:44.48,Default,,0,0,0,,The Pacific Ocean is bigger than all
+Dialogue: 0,0:00:44.49,0:00:45.74,Default,,0,0,0,,the land on Earth combined.
+Dialogue: 0,0:00:46.09,0:00:47.71,Default,,0,0,0,,Its surface covers about one hundred
+Dialogue: 0,0:00:47.72,0:00:49.76,Default,,0,0,0,,sixty-five million square kilometers
+Dialogue: 0,0:00:50.05,0:00:51.98,Default,,0,0,0,,while every continent island and
+Dialogue: 0,0:00:51.99,0:00:53.59,Default,,0,0,0,,country together covers roughly one
+Dialogue: 0,0:00:53.60,0:00:54.87,Default,,0,0,0,,hundred forty-nine million.
+Dialogue: 0,0:00:55.21,0:00:57.16,Default,,0,0,0,,At its widest the Pacific stretches
+Dialogue: 0,0:00:57.17,0:00:58.46,Default,,0,0,0,,about nineteen thousand eight
+Dialogue: 0,0:00:58.47,0:01:00.50,Default,,0,0,0,,hundred kilometers nearly six times
+Dialogue: 0,0:01:00.51,0:01:01.58,Default,,0,0,0,,the diameter of the Moon.
+Dialogue: 0,0:01:01.92,0:01:03.40,Default,,0,0,0,,One ocean bigger than every
+Dialogue: 0,0:01:03.41,0:01:04.89,Default,,0,0,0,,continent you have ever seen on a
+Dialogue: 0,0:01:04.85,0:01:05.21,Default,,0,0,0,,map.
+Dialogue: 0,0:01:05.55,0:01:07.04,Default,,0,0,0,,You could fit every country on Earth
+Dialogue: 0,0:01:07.05,0:01:08.69,Default,,0,0,0,,inside it and there would still be
+Dialogue: 0,0:01:08.70,0:01:09.55,Default,,0,0,0,,ocean left over.
+Dialogue: 0,0:01:10.45,0:01:11.06,Default,,0,0,0,,Fact three.
+Dialogue: 0,0:01:11.40,0:01:12.99,Default,,0,0,0,,Mount Everest would completely fit
+Dialogue: 0,0:01:13.00,0:01:14.85,Default,,0,0,0,,inside the Mariana Trench with room
+Dialogue: 0,0:01:14.86,0:01:15.38,Default,,0,0,0,,to spare.
+Dialogue: 0,0:01:15.73,0:01:17.28,Default,,0,0,0,,The trench plunges roughly eleven
+Dialogue: 0,0:01:17.29,0:01:19.25,Default,,0,0,0,,kilometers below the surface while
+Dialogue: 0,0:01:19.27,0:01:20.80,Default,,0,0,0,,Everest rises just under nine
+Dialogue: 0,0:01:20.81,0:01:22.21,Default,,0,0,0,,kilometers above sea level.
+Dialogue: 0,0:01:22.55,0:01:24.32,Default,,0,0,0,,Drop Everest into Challenger Deep
+Dialogue: 0,0:01:24.60,0:01:26.50,Default,,0,0,0,,the deepest known point and its peak
+Dialogue: 0,0:01:26.52,0:01:27.72,Default,,0,0,0,,would still sit more than two
+Dialogue: 0,0:01:27.73,0:01:28.80,Default,,0,0,0,,kilometers underwater.
+Dialogue: 0,0:01:29.15,0:01:30.61,Default,,0,0,0,,The ocean's deepest places make
+Dialogue: 0,0:01:30.69,0:01:32.19,Default,,0,0,0,,Earth's tallest mountain look small.
+Dialogue: 0,0:01:32.53,0:01:34.12,Default,,0,0,0,,Everyday maps make the ocean look
+Dialogue: 0,0:01:34.13,0:01:35.94,Default,,0,0,0,,calm and shallow but its deepest
+Dialogue: 0,0:01:35.95,0:01:37.40,Default,,0,0,0,,trenches are deeper than the routes
+Dialogue: 0,0:01:37.41,0:01:38.20,Default,,0,0,0,,airplanes fly.
+Dialogue: 0,0:01:39.10,0:01:39.74,Default,,0,0,0,,Fact four.
+Dialogue: 0,0:01:40.08,0:01:41.79,Default,,0,0,0,,There is a waterfall under the ocean
+Dialogue: 0,0:01:42.12,0:01:43.44,Default,,0,0,0,,and it drops for kilometers.
+Dialogue: 0,0:01:43.79,0:01:45.65,Default,,0,0,0,,Near Greenland and Iceland cold
+Dialogue: 0,0:01:45.67,0:01:47.08,Default,,0,0,0,,dense water from the Nordic Seas
+Dialogue: 0,0:01:47.09,0:01:48.79,Default,,0,0,0,,sinks and plunges down a slope in
+Dialogue: 0,0:01:48.80,0:01:49.67,Default,,0,0,0,,the Denmark Strait.
+Dialogue: 0,0:01:50.01,0:01:51.64,Default,,0,0,0,,The underwater falls drop roughly
+Dialogue: 0,0:01:51.65,0:01:53.51,Default,,0,0,0,,three kilometers taller than Angel
+Dialogue: 0,0:01:53.53,0:01:55.70,Default,,0,0,0,,Falls the tallest waterfall on land.
+Dialogue: 0,0:01:56.04,0:01:57.95,Default,,0,0,0,,It is invisible from the surface but
+Dialogue: 0,0:01:57.96,0:01:59.61,Default,,0,0,0,,ocean sensors track its powerful
+Dialogue: 0,0:01:59.62,0:02:00.41,Default,,0,0,0,,flow every day.
+Dialogue: 0,0:02:00.75,0:02:02.16,Default,,0,0,0,,Standing at the bottom would mean
+Dialogue: 0,0:02:02.17,0:02:03.84,Default,,0,0,0,,crushing pressure from kilometers of
+Dialogue: 0,0:02:03.86,0:02:05.31,Default,,0,0,0,,cold sinking water above you.
+Dialogue: 0,0:02:06.19,0:02:06.90,Default,,0,0,0,,Fact five.
+Dialogue: 0,0:02:07.24,0:02:08.93,Default,,0,0,0,,The longest mountain range on Earth
+Dialogue: 0,0:02:08.94,0:02:10.66,Default,,0,0,0,,is underwater and most people have
+Dialogue: 0,0:02:10.68,0:02:11.39,Default,,0,0,0,,never heard of it.
+Dialogue: 0,0:02:11.74,0:02:13.45,Default,,0,0,0,,The mid-ocean ridge system stretches
+Dialogue: 0,0:02:13.46,0:02:15.40,Default,,0,0,0,,about sixty-five thousand kilometers
+Dialogue: 0,0:02:15.46,0:02:17.39,Default,,0,0,0,,along the seafloor wrapping around
+Dialogue: 0,0:02:17.40,0:02:18.54,Default,,0,0,0,,the planet like the seam on a
+Dialogue: 0,0:02:18.51,0:02:19.05,Default,,0,0,0,,baseball.
+Dialogue: 0,0:02:19.39,0:02:21.41,Default,,0,0,0,,Earthquakes and volcanoes constantly
+Dialogue: 0,0:02:21.42,0:02:23.10,Default,,0,0,0,,reshape it as tectonic plates pull
+Dialogue: 0,0:02:23.12,0:02:24.94,Default,,0,0,0,,apart and new crust forms on the
+Dialogue: 0,0:02:24.96,0:02:27.00,Default,,0,0,0,,ocean floor quietly rebuilding the
+Dialogue: 0,0:02:27.01,0:02:27.42,Default,,0,0,0,,planet.
+Dialogue: 0,0:02:27.76,0:02:29.70,Default,,0,0,0,,New ocean floor is constantly being
+Dialogue: 0,0:02:29.71,0:02:31.42,Default,,0,0,0,,created along those cracks as the
+Dialogue: 0,0:02:31.43,0:02:33.14,Default,,0,0,0,,planet slowly rebuilds itself.
+Dialogue: 0,0:02:34.04,0:02:34.86,Default,,0,0,0,,Fact six.
+Dialogue: 0,0:02:35.20,0:02:37.02,Default,,0,0,0,,In the deep ocean animals make their
+Dialogue: 0,0:02:37.05,0:02:37.53,Default,,0,0,0,,own light.
+Dialogue: 0,0:02:37.87,0:02:39.77,Default,,0,0,0,,This glow is called bioluminescence
+Dialogue: 0,0:02:39.91,0:02:41.66,Default,,0,0,0,,and scientists believe a majority of
+Dialogue: 0,0:02:41.67,0:02:43.18,Default,,0,0,0,,deep-sea animals can produce it.
+Dialogue: 0,0:02:43.52,0:02:45.08,Default,,0,0,0,,Glowing shrimp release clouds of
+Dialogue: 0,0:02:45.09,0:02:46.81,Default,,0,0,0,,light when threatened some fish use
+Dialogue: 0,0:02:46.82,0:02:48.78,Default,,0,0,0,,glowing organs to communicate and
+Dialogue: 0,0:02:48.79,0:02:50.47,Default,,0,0,0,,tiny plankton sparkle when waves
+Dialogue: 0,0:02:50.48,0:02:51.42,Default,,0,0,0,,disturb them at night.
+Dialogue: 0,0:02:51.76,0:02:53.40,Default,,0,0,0,,Where sunlight never reaches life
+Dialogue: 0,0:02:53.42,0:02:54.64,Default,,0,0,0,,brought its own flashlights.
+Dialogue: 0,0:02:54.98,0:02:56.59,Default,,0,0,0,,Some of these animals even flash
+Dialogue: 0,0:02:56.60,0:02:58.38,Default,,0,0,0,,patterns of light like Morse code
+Dialogue: 0,0:02:58.39,0:02:59.96,Default,,0,0,0,,messages in the pitch black.
+Dialogue: 0,0:03:00.87,0:03:01.58,Default,,0,0,0,,Fact seven.
+Dialogue: 0,0:03:01.92,0:03:03.67,Default,,0,0,0,,One ocean current moves more water
+Dialogue: 0,0:03:03.68,0:03:04.80,Default,,0,0,0,,than all the rivers on Earth
+Dialogue: 0,0:03:04.82,0:03:05.35,Default,,0,0,0,,combined.
+Dialogue: 0,0:03:05.69,0:03:07.41,Default,,0,0,0,,The Gulf Stream carries warm water
+Dialogue: 0,0:03:07.42,0:03:09.23,Default,,0,0,0,,along the United States East Coast
+Dialogue: 0,0:03:09.27,0:03:11.24,Default,,0,0,0,,at an enormous rate tens of millions
+Dialogue: 0,0:03:11.26,0:03:12.85,Default,,0,0,0,,of cubic meters every second.
+Dialogue: 0,0:03:13.19,0:03:14.71,Default,,0,0,0,,That flow transports heat from the
+Dialogue: 0,0:03:14.70,0:03:16.47,Default,,0,0,0,,tropics toward Europe softening
+Dialogue: 0,0:03:16.48,0:03:17.91,Default,,0,0,0,,winters for millions of people who
+Dialogue: 0,0:03:17.92,0:03:19.72,Default,,0,0,0,,may never realize an invisible river
+Dialogue: 0,0:03:19.73,0:03:21.28,Default,,0,0,0,,in the Atlantic helps decide their
+Dialogue: 0,0:03:21.29,0:03:21.64,Default,,0,0,0,,weather.
+Dialogue: 0,0:03:21.99,0:03:23.70,Default,,0,0,0,,Sea turtles and ships can ride this
+Dialogue: 0,0:03:23.71,0:03:25.49,Default,,0,0,0,,current for thousands of kilometers
+Dialogue: 0,0:03:25.76,0:03:27.26,Default,,0,0,0,,carried along like a giant moving
+Dialogue: 0,0:03:27.27,0:03:27.75,Default,,0,0,0,,highway.
+Dialogue: 0,0:03:28.66,0:03:29.22,Default,,0,0,0,,Fact eight.
+Dialogue: 0,0:03:29.56,0:03:31.13,Default,,0,0,0,,Sound travels about five times
+Dialogue: 0,0:03:31.14,0:03:32.66,Default,,0,0,0,,faster underwater than through air.
+Dialogue: 0,0:03:33.00,0:03:35.01,Default,,0,0,0,,In deep water a special layer called
+Dialogue: 0,0:03:35.02,0:03:36.79,Default,,0,0,0,,the SOFAR channel lets low sounds
+Dialogue: 0,0:03:36.80,0:03:38.23,Default,,0,0,0,,travel enormous distances with
+Dialogue: 0,0:03:38.24,0:03:38.95,Default,,0,0,0,,little loss.
+Dialogue: 0,0:03:39.29,0:03:40.93,Default,,0,0,0,,Baleen whales produce deep calls
+Dialogue: 0,0:03:40.94,0:03:42.70,Default,,0,0,0,,that can cross ocean basins and
+Dialogue: 0,0:03:42.71,0:03:44.17,Default,,0,0,0,,researchers have used similar
+Dialogue: 0,0:03:44.18,0:03:45.54,Default,,0,0,0,,acoustic channels to track
+Dialogue: 0,0:03:45.55,0:03:47.46,Default,,0,0,0,,earthquakes and volcanic activity
+Dialogue: 0,0:03:47.47,0:03:49.61,Default,,0,0,0,,across entire oceans listening to a
+Dialogue: 0,0:03:49.62,0:03:51.23,Default,,0,0,0,,planet hiding beneath the waves.
+Dialogue: 0,0:03:51.58,0:03:53.37,Default,,0,0,0,,Sensitive underwater microphones can
+Dialogue: 0,0:03:53.38,0:03:54.81,Default,,0,0,0,,hear one whale singing across an
+Dialogue: 0,0:03:54.82,0:03:56.09,Default,,0,0,0,,entire ocean basin.
+Dialogue: 0,0:03:56.99,0:03:57.59,Default,,0,0,0,,Fact nine.
+Dialogue: 0,0:03:57.93,0:03:59.40,Default,,0,0,0,,The deepest shipwreck ever found
+Dialogue: 0,0:03:59.41,0:04:01.21,Default,,0,0,0,,sits nearly seven kilometers down.
+Dialogue: 0,0:04:01.55,0:04:03.17,Default,,0,0,0,,In twenty twenty-two explorers
+Dialogue: 0,0:04:03.18,0:04:04.77,Default,,0,0,0,,located the American destroyer
+Dialogue: 0,0:04:04.79,0:04:05.49,Default,,0,0,0,,Samuel B.
+Dialogue: 0,0:04:05.89,0:04:07.45,Default,,0,0,0,,Roberts at about six thousand eight
+Dialogue: 0,0:04:07.46,0:04:09.17,Default,,0,0,0,,hundred ninety-five meters the
+Dialogue: 0,0:04:09.18,0:04:10.28,Default,,0,0,0,,deepest wreck discovered.
+Dialogue: 0,0:04:10.62,0:04:12.39,Default,,0,0,0,,The ship sank during World War Two.
+Dialogue: 0,0:04:12.73,0:04:13.91,Default,,0,0,0,,Finding it required deep
+Dialogue: 0,0:04:13.92,0:04:16.42,Default,,0,0,0,,submersibles careful sonar maps and
+Dialogue: 0,0:04:16.44,0:04:17.47,Default,,0,0,0,,months of searching one of the
+Dialogue: 0,0:04:17.49,0:04:19.45,Default,,0,0,0,,darkest coldest places on Earth.
+Dialogue: 0,0:04:19.80,0:04:21.54,Default,,0,0,0,,Down there the pressure is hundreds
+Dialogue: 0,0:04:21.55,0:04:22.87,Default,,0,0,0,,of times stronger than the air
+Dialogue: 0,0:04:22.89,0:04:24.27,Default,,0,0,0,,pressure you feel at sea level.
+Dialogue: 0,0:04:25.16,0:04:25.75,Default,,0,0,0,,Fact ten.
+Dialogue: 0,0:04:26.09,0:04:27.75,Default,,0,0,0,,Scientists estimate more than eighty
+Dialogue: 0,0:04:27.77,0:04:29.61,Default,,0,0,0,,percent of the ocean remains unseen
+Dialogue: 0,0:04:29.66,0:04:30.24,Default,,0,0,0,,and unmapped.
+Dialogue: 0,0:04:30.58,0:04:32.08,Default,,0,0,0,,We have better maps of the surface
+Dialogue: 0,0:04:32.09,0:04:33.64,Default,,0,0,0,,of Mars in some ways than of our own
+Dialogue: 0,0:04:33.65,0:04:34.25,Default,,0,0,0,,seafloor.
+Dialogue: 0,0:04:34.59,0:04:36.48,Default,,0,0,0,,Sonar surveys are slowly revealing
+Dialogue: 0,0:04:36.49,0:04:38.40,Default,,0,0,0,,mountains trenches and lost
+Dialogue: 0,0:04:38.44,0:04:39.74,Default,,0,0,0,,ecosystems hiding below.
+Dialogue: 0,0:04:40.08,0:04:41.70,Default,,0,0,0,,Every expedition still discovers
+Dialogue: 0,0:04:41.72,0:04:43.58,Default,,0,0,0,,species new to science down in
+Dialogue: 0,0:04:43.59,0:04:44.95,Default,,0,0,0,,permanent darkness where pressure
+Dialogue: 0,0:04:44.96,0:04:46.49,Default,,0,0,0,,would crush an ordinary submarine
+Dialogue: 0,0:04:46.50,0:04:47.31,Default,,0,0,0,,like a tin can.
+Dialogue: 0,0:04:47.65,0:04:49.26,Default,,0,0,0,,Sailors have crossed the surface for
+Dialogue: 0,0:04:49.28,0:04:51.13,Default,,0,0,0,,millennia while almost everything
+Dialogue: 0,0:04:51.14,0:04:52.74,Default,,0,0,0,,below a few hundred meters stays
+Dialogue: 0,0:04:52.75,0:04:53.19,Default,,0,0,0,,unknown.
+Dialogue: 0,0:04:54.08,0:04:54.76,Default,,0,0,0,,Fact eleven.
+Dialogue: 0,0:04:55.10,0:04:56.43,Default,,0,0,0,,Near boiling vents on the ocean
+Dialogue: 0,0:04:56.44,0:04:58.21,Default,,0,0,0,,floor life thrives without any
+Dialogue: 0,0:04:58.23,0:04:59.06,Default,,0,0,0,,sunlight at all.
+Dialogue: 0,0:04:59.40,0:05:00.91,Default,,0,0,0,,Hydrothermal vents discovered in
+Dialogue: 0,0:05:00.93,0:05:02.81,Default,,0,0,0,,nineteen seventy-seven erupt water
+Dialogue: 0,0:05:02.82,0:05:04.64,Default,,0,0,0,,heated by Earth's crust sometimes
+Dialogue: 0,0:05:04.65,0:05:06.08,Default,,0,0,0,,hundreds of degrees Celsius.
+Dialogue: 0,0:05:06.42,0:05:08.26,Default,,0,0,0,,Bacteria feed on chemicals instead
+Dialogue: 0,0:05:08.27,0:05:09.76,Default,,0,0,0,,of light through chemosynthesis
+Dialogue: 0,0:05:10.04,0:05:11.69,Default,,0,0,0,,forming the base of ecosystems with
+Dialogue: 0,0:05:11.70,0:05:14.17,Default,,0,0,0,,giant tube worms crabs and ghostly
+Dialogue: 0,0:05:14.18,0:05:14.96,Default,,0,0,0,,white creatures.
+Dialogue: 0,0:05:15.30,0:05:16.81,Default,,0,0,0,,Sunlight is not the only way to
+Dialogue: 0,0:05:16.82,0:05:17.65,Default,,0,0,0,,build a food web.
+Dialogue: 0,0:05:17.99,0:05:19.90,Default,,0,0,0,,For decades scientists assumed
+Dialogue: 0,0:05:19.91,0:05:21.39,Default,,0,0,0,,nothing could live in that darkness.
+Dialogue: 0,0:05:21.73,0:05:23.21,Default,,0,0,0,,They were spectacularly wrong.
+Dialogue: 0,0:05:24.10,0:05:24.78,Default,,0,0,0,,Fact twelve.
+Dialogue: 0,0:05:25.12,0:05:26.80,Default,,0,0,0,,The Great Pacific Garbage Patch is
+Dialogue: 0,0:05:26.82,0:05:28.92,Default,,0,0,0,,roughly twice the size of Texas but
+Dialogue: 0,0:05:28.93,0:05:29.86,Default,,0,0,0,,mostly invisible.
+Dialogue: 0,0:05:30.20,0:05:31.66,Default,,0,0,0,,Ocean currents swirl floating
+Dialogue: 0,0:05:31.67,0:05:33.56,Default,,0,0,0,,plastic into a vast region between
+Dialogue: 0,0:05:33.57,0:05:35.05,Default,,0,0,0,,Hawaii and California.
+Dialogue: 0,0:05:35.39,0:05:36.52,Default,,0,0,0,,Much of it has broken into
+Dialogue: 0,0:05:36.53,0:05:38.61,Default,,0,0,0,,microscopic pieces forming a soup
+Dialogue: 0,0:05:38.62,0:05:40.40,Default,,0,0,0,,that marine life mistakes for food.
+Dialogue: 0,0:05:40.74,0:05:42.21,Default,,0,0,0,,Cleaning it is extremely hard
+Dialogue: 0,0:05:42.22,0:05:43.84,Default,,0,0,0,,because the debris is spread across
+Dialogue: 0,0:05:43.86,0:05:45.50,Default,,0,0,0,,millions of square kilometers of
+Dialogue: 0,0:05:45.51,0:05:46.07,Default,,0,0,0,,open ocean.
+Dialogue: 0,0:05:46.42,0:05:48.17,Default,,0,0,0,,Because so much of it is microscopic
+Dialogue: 0,0:05:48.18,0:05:50.07,Default,,0,0,0,,plastic you cannot simply scoop the
+Dialogue: 0,0:05:50.07,0:05:51.05,Default,,0,0,0,,problem out with a net.
+Dialogue: 0,0:05:51.95,0:05:53.27,Default,,0,0,0,,So which of these twelve facts
+Dialogue: 0,0:05:53.29,0:05:54.32,Default,,0,0,0,,surprised you the most?
+Dialogue: 0,0:05:54.66,0:05:56.14,Default,,0,0,0,,The underwater waterfall the
+Dialogue: 0,0:05:56.15,0:05:58.27,Default,,0,0,0,,oxygen-making plankton or the ocean
+Dialogue: 0,0:05:58.28,0:05:59.57,Default,,0,0,0,,bigger than all land combined?
+Dialogue: 0,0:05:59.91,0:06:01.75,Default,,0,0,0,,Tell me in the comments subscribe to
+Dialogue: 0,0:06:01.74,0:06:03.54,Default,,0,0,0,,FactBlast and I will see you in the
+Dialogue: 0,0:06:03.53,0:06:05.28,Default,,0,0,0,,next video with twelve more facts
+Dialogue: 0,0:06:05.29,0:06:06.63,Default,,0,0,0,,that sound completely fake.

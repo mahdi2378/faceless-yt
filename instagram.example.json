@@ -1,0 +1,8 @@
+{
+  "mode": "instagram_login",
+  "host": "graph.instagram.com",
+  "apiVersion": "v23.0",
+  "igUserId": "YOUR_INSTAGRAM_USER_ID",
+  "accessToken": "YOUR_LONG_LIVED_ACCESS_TOKEN",
+  "appSecret": ""
+}

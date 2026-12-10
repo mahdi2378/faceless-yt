@@ -1,0 +1,22 @@
+{
+  "webhookVerifyToken": "CHANGE_ME_TO_A_RANDOM_STRING",
+  "dryRunSend": true,
+  "autoDmReply": true,
+  "autoCommentReply": false,
+  "defaultDmReply": "Thanks for messaging FactBlast! We post new facts every day — what topic would you like next?",
+  "defaultCommentReply": "Thanks for watching! 🙌",
+  "rules": [
+    {
+      "keywords": ["link", "youtube", "channel", "video"],
+      "reply": "Here's our channel with all the facts: https://www.youtube.com/@factblast345"
+    },
+    {
+      "keywords": ["hi", "hello", "hey"],
+      "reply": "Hi there! Thanks for messaging FactBlast. Ask me for a link, or tell me a topic you want a fact video on!"
+    },
+    {
+      "keywords": ["fact", "next", "topic", "suggest"],
+      "reply": "New facts drop every day! Tell me a topic (ocean, space, animals...) and we'll cover it soon."
+    }
+  ]
+}

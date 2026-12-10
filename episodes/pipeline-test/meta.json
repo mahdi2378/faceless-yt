@@ -1,0 +1,13 @@
+{
+  "slug": "pipeline-test",
+  "file": "/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/final.mp4",
+  "thumbnail": "/data/user/0/ai.antigem/files/home/projects/faceless-yt/episodes/pipeline-test/thumbnail.jpg",
+  "title": "Pipeline Test",
+  "description": "Internal pipeline test.",
+  "tags": [
+    "test"
+  ],
+  "privacy": "private",
+  "categoryId": "27",
+  "duration": 10
+}
