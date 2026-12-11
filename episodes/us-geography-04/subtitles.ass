@@ -1,0 +1,243 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Droid Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,3,1,2,90,90,66,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.58,Default,,0,0,0,,Most Americans think they know their
+Dialogue: 0,0:00:01.59,0:00:02.23,Default,,0,0,0,,own country.
+Dialogue: 0,0:00:02.57,0:00:03.97,Default,,0,0,0,,But the United States hides some
+Dialogue: 0,0:00:03.98,0:00:05.52,Default,,0,0,0,,genuinely shocking geography.
+Dialogue: 0,0:00:05.86,0:00:07.40,Default,,0,0,0,,Twelve facts in this video sound
+Dialogue: 0,0:00:07.42,0:00:08.88,Default,,0,0,0,,made up yet every one of them
+Dialogue: 0,0:00:08.89,0:00:10.03,Default,,0,0,0,,measures true on a map.
+Dialogue: 0,0:00:10.38,0:00:11.71,Default,,0,0,0,,And one of them involves a state
+Dialogue: 0,0:00:11.72,0:00:13.01,Default,,0,0,0,,that is literally flatter than a
+Dialogue: 0,0:00:12.98,0:00:13.59,Default,,0,0,0,,pancake.
+Dialogue: 0,0:00:13.94,0:00:14.69,Default,,0,0,0,,Seriously.
+Dialogue: 0,0:00:15.59,0:00:16.14,Default,,0,0,0,,Fact one.
+Dialogue: 0,0:00:16.47,0:00:18.18,Default,,0,0,0,,Alaska has more coastline than the
+Dialogue: 0,0:00:18.20,0:00:19.95,Default,,0,0,0,,rest of the United States combined.
+Dialogue: 0,0:00:20.30,0:00:22.01,Default,,0,0,0,,NOAA measures roughly thirty-three
+Dialogue: 0,0:00:22.02,0:00:23.73,Default,,0,0,0,,thousand nine hundred miles of tidal
+Dialogue: 0,0:00:23.74,0:00:25.26,Default,,0,0,0,,shoreline in Alaska alone.
+Dialogue: 0,0:00:25.60,0:00:27.17,Default,,0,0,0,,Every other state put together comes
+Dialogue: 0,0:00:27.18,0:00:28.75,Default,,0,0,0,,to only about eighteen thousand.
+Dialogue: 0,0:00:29.09,0:00:30.83,Default,,0,0,0,,That is why Alaska a state with
+Dialogue: 0,0:00:30.84,0:00:32.71,Default,,0,0,0,,fewer than a million people holds
+Dialogue: 0,0:00:32.72,0:00:33.96,Default,,0,0,0,,more of America's edge than
+Dialogue: 0,0:00:33.97,0:00:34.72,Default,,0,0,0,,everybody else.
+Dialogue: 0,0:00:35.06,0:00:36.63,Default,,0,0,0,,The map looks like Alaska is just
+Dialogue: 0,0:00:36.64,0:00:37.29,Default,,0,0,0,,the big corner.
+Dialogue: 0,0:00:37.63,0:00:39.40,Default,,0,0,0,,Really it is most of the outline.
+Dialogue: 0,0:00:39.74,0:00:41.52,Default,,0,0,0,,The Aleutian chain alone arcs over a
+Dialogue: 0,0:00:41.51,0:00:43.35,Default,,0,0,0,,thousand miles toward Russia a
+Dialogue: 0,0:00:43.33,0:00:45.04,Default,,0,0,0,,curved string of volcanic islands
+Dialogue: 0,0:00:45.05,0:00:46.46,Default,,0,0,0,,lost in fog and wind.
+Dialogue: 0,0:00:47.36,0:00:47.95,Default,,0,0,0,,Fact two.
+Dialogue: 0,0:00:48.29,0:00:49.81,Default,,0,0,0,,Michigan has more freshwater
+Dialogue: 0,0:00:49.82,0:00:51.44,Default,,0,0,0,,shoreline than any other state in
+Dialogue: 0,0:00:51.44,0:00:51.94,Default,,0,0,0,,America.
+Dialogue: 0,0:00:52.28,0:00:53.95,Default,,0,0,0,,Its mainland Great Lakes coastline
+Dialogue: 0,0:00:53.96,0:00:55.58,Default,,0,0,0,,runs over three thousand two hundred
+Dialogue: 0,0:00:55.59,0:00:56.04,Default,,0,0,0,,miles.
+Dialogue: 0,0:00:56.38,0:00:57.84,Default,,0,0,0,,Add hundreds of islands and the
+Dialogue: 0,0:00:57.84,0:00:59.41,Default,,0,0,0,,total shoreline climbs past
+Dialogue: 0,0:00:59.42,0:01:00.80,Default,,0,0,0,,thirty-six thousand miles.
+Dialogue: 0,0:01:01.15,0:01:02.48,Default,,0,0,0,,That is more edge than several
+Dialogue: 0,0:01:02.49,0:01:03.76,Default,,0,0,0,,entire ocean coasts.
+Dialogue: 0,0:01:04.11,0:01:05.74,Default,,0,0,0,,No wonder Michigan calls itself the
+Dialogue: 0,0:01:05.76,0:01:06.65,Default,,0,0,0,,Great Lakes State.
+Dialogue: 0,0:01:06.99,0:01:08.41,Default,,0,0,0,,Water is not near Michigan.
+Dialogue: 0,0:01:08.75,0:01:10.49,Default,,0,0,0,,Michigan is basically inside the
+Dialogue: 0,0:01:10.50,0:01:10.86,Default,,0,0,0,,water.
+Dialogue: 0,0:01:11.77,0:01:13.76,Default,,0,0,0,,Fact three The Missouri River is
+Dialogue: 0,0:01:13.77,0:01:15.44,Default,,0,0,0,,longer than the Mississippi River
+Dialogue: 0,0:01:15.78,0:01:17.34,Default,,0,0,0,,Everyone learns the Mississippi is
+Dialogue: 0,0:01:17.35,0:01:19.26,Default,,0,0,0,,America's mighty river but measured
+Dialogue: 0,0:01:19.27,0:01:20.76,Default,,0,0,0,,from its source the Missouri
+Dialogue: 0,0:01:20.77,0:01:22.40,Default,,0,0,0,,stretches about two thousand three
+Dialogue: 0,0:01:22.41,0:01:24.50,Default,,0,0,0,,hundred forty-one miles The upper
+Dialogue: 0,0:01:24.51,0:01:26.24,Default,,0,0,0,,Mississippi measures closer to two
+Dialogue: 0,0:01:26.26,0:01:28.20,Default,,0,0,0,,thousand three hundred twenty Join
+Dialogue: 0,0:01:28.21,0:01:29.85,Default,,0,0,0,,them and the combined system runs
+Dialogue: 0,0:01:29.86,0:01:31.28,Default,,0,0,0,,more than three thousand seven
+Dialogue: 0,0:01:31.29,0:01:33.02,Default,,0,0,0,,hundred miles to the Gulf of Mexico
+Dialogue: 0,0:01:33.37,0:01:34.94,Default,,0,0,0,,The famous river is actually the
+Dialogue: 0,0:01:34.95,0:01:36.74,Default,,0,0,0,,junior partner Along the way it
+Dialogue: 0,0:01:36.74,0:01:38.68,Default,,0,0,0,,swallows the Yellowstone the Platte
+Dialogue: 0,0:01:39.11,0:01:40.52,Default,,0,0,0,,and the Kansas before surrendering
+Dialogue: 0,0:01:40.54,0:01:41.81,Default,,0,0,0,,its flow near St. Louis
+Dialogue: 0,0:01:42.70,0:01:43.34,Default,,0,0,0,,Fact four.
+Dialogue: 0,0:01:43.68,0:01:45.57,Default,,0,0,0,,America's highest and lowest points
+Dialogue: 0,0:01:45.58,0:01:47.16,Default,,0,0,0,,sit almost next door to each other.
+Dialogue: 0,0:01:47.50,0:01:49.12,Default,,0,0,0,,Death Valley's Badwater Basin
+Dialogue: 0,0:01:49.13,0:01:50.89,Default,,0,0,0,,plunges two hundred eighty-two feet
+Dialogue: 0,0:01:50.90,0:01:52.88,Default,,0,0,0,,below sea level the lowest point in
+Dialogue: 0,0:01:52.88,0:01:53.60,Default,,0,0,0,,North America.
+Dialogue: 0,0:01:53.94,0:01:55.36,Default,,0,0,0,,Mount Whitney rises fourteen
+Dialogue: 0,0:01:55.37,0:01:57.41,Default,,0,0,0,,thousand five hundred five feet the
+Dialogue: 0,0:01:57.42,0:01:58.81,Default,,0,0,0,,tallest peak in the contiguous
+Dialogue: 0,0:01:58.82,0:01:59.63,Default,,0,0,0,,United States.
+Dialogue: 0,0:01:59.97,0:02:01.63,Default,,0,0,0,,The two are roughly eighty-five
+Dialogue: 0,0:02:01.64,0:02:02.31,Default,,0,0,0,,miles apart.
+Dialogue: 0,0:02:02.66,0:02:04.10,Default,,0,0,0,,Stand at the bottom of the deepest
+Dialogue: 0,0:02:04.11,0:02:05.61,Default,,0,0,0,,ditch and the highest roof of the
+Dialogue: 0,0:02:05.62,0:02:07.44,Default,,0,0,0,,Lower Forty-Eight is basically one
+Dialogue: 0,0:02:07.46,0:02:08.29,Default,,0,0,0,,road trip away.
+Dialogue: 0,0:02:09.19,0:02:09.90,Default,,0,0,0,,Fact five.
+Dialogue: 0,0:02:10.24,0:02:11.85,Default,,0,0,0,,Texas used to be its own country.
+Dialogue: 0,0:02:12.19,0:02:13.46,Default,,0,0,0,,After winning independence from
+Dialogue: 0,0:02:13.47,0:02:15.64,Default,,0,0,0,,Mexico in eighteen thirty-six the
+Dialogue: 0,0:02:15.66,0:02:17.25,Default,,0,0,0,,Republic of Texas ran its own
+Dialogue: 0,0:02:17.26,0:02:18.84,Default,,0,0,0,,government for almost nine years.
+Dialogue: 0,0:02:19.18,0:02:21.47,Default,,0,0,0,,The United States Britain and France
+Dialogue: 0,0:02:21.48,0:02:23.58,Default,,0,0,0,,all recognized it and Texas even
+Dialogue: 0,0:02:23.59,0:02:25.06,Default,,0,0,0,,kept its own navy patrolling the
+Dialogue: 0,0:02:25.07,0:02:25.40,Default,,0,0,0,,Gulf.
+Dialogue: 0,0:02:25.74,0:02:27.40,Default,,0,0,0,,In eighteen forty-five it joined the
+Dialogue: 0,0:02:27.38,0:02:27.74,Default,,0,0,0,,Union.
+Dialogue: 0,0:02:28.09,0:02:29.84,Default,,0,0,0,,And to this day Texas remains the
+Dialogue: 0,0:02:29.87,0:02:31.73,Default,,0,0,0,,only state allowed to fly its flag
+Dialogue: 0,0:02:31.74,0:02:33.25,Default,,0,0,0,,at the same height as the Stars and
+Dialogue: 0,0:02:33.26,0:02:33.76,Default,,0,0,0,,Stripes.
+Dialogue: 0,0:02:34.10,0:02:35.54,Default,,0,0,0,,For nine years it issued its own
+Dialogue: 0,0:02:35.55,0:02:37.58,Default,,0,0,0,,postage stamps and collected customs
+Dialogue: 0,0:02:37.59,0:02:39.75,Default,,0,0,0,,duties behaving like a small nation
+Dialogue: 0,0:02:39.76,0:02:40.92,Default,,0,0,0,,in every way that mattered.
+Dialogue: 0,0:02:41.82,0:02:42.63,Default,,0,0,0,,Fact six.
+Dialogue: 0,0:02:42.97,0:02:45.07,Default,,0,0,0,,Kansas is flatter than a pancake and
+Dialogue: 0,0:02:45.06,0:02:46.58,Default,,0,0,0,,scientists actually measured it.
+Dialogue: 0,0:02:46.92,0:02:48.67,Default,,0,0,0,,Researchers compared the elevation
+Dialogue: 0,0:02:48.68,0:02:50.72,Default,,0,0,0,,changes across Kansas to the profile
+Dialogue: 0,0:02:50.73,0:02:52.59,Default,,0,0,0,,of a real pancake scaled up.
+Dialogue: 0,0:02:52.94,0:02:54.95,Default,,0,0,0,,The genuine Kansas changed elevation
+Dialogue: 0,0:02:55.02,0:02:56.44,Default,,0,0,0,,even less than the pancake did.
+Dialogue: 0,0:02:56.78,0:02:58.74,Default,,0,0,0,,Yes Kansas really is that flat.
+Dialogue: 0,0:02:59.08,0:03:00.66,Default,,0,0,0,,It still has gentle hills and river
+Dialogue: 0,0:03:00.67,0:03:02.51,Default,,0,0,0,,valleys but from a highway window
+Dialogue: 0,0:03:02.52,0:03:04.17,Default,,0,0,0,,the horizon is one ruler-straight
+Dialogue: 0,0:03:04.19,0:03:04.49,Default,,0,0,0,,line.
+Dialogue: 0,0:03:04.84,0:03:06.43,Default,,0,0,0,,This is the rare statistic your eyes
+Dialogue: 0,0:03:06.44,0:03:07.25,Default,,0,0,0,,believe instantly.
+Dialogue: 0,0:03:08.14,0:03:08.85,Default,,0,0,0,,Fact seven.
+Dialogue: 0,0:03:09.19,0:03:10.86,Default,,0,0,0,,Crater Lake in Oregon is the deepest
+Dialogue: 0,0:03:10.87,0:03:12.05,Default,,0,0,0,,lake in the United States.
+Dialogue: 0,0:03:12.40,0:03:14.14,Default,,0,0,0,,It plunges one thousand nine hundred
+Dialogue: 0,0:03:14.15,0:03:16.04,Default,,0,0,0,,forty-three feet down deeper than
+Dialogue: 0,0:03:16.05,0:03:17.80,Default,,0,0,0,,the Empire State Building is tall.
+Dialogue: 0,0:03:18.14,0:03:19.69,Default,,0,0,0,,The lake formed inside a collapsed
+Dialogue: 0,0:03:19.71,0:03:21.27,Default,,0,0,0,,volcano roughly seventy-seven
+Dialogue: 0,0:03:21.29,0:03:22.12,Default,,0,0,0,,hundred years ago.
+Dialogue: 0,0:03:22.47,0:03:24.27,Default,,0,0,0,,No stream flows into it and none
+Dialogue: 0,0:03:24.28,0:03:24.87,Default,,0,0,0,,flows out.
+Dialogue: 0,0:03:25.21,0:03:27.07,Default,,0,0,0,,Rain and snowmelt alone keep it full
+Dialogue: 0,0:03:27.41,0:03:29.05,Default,,0,0,0,,which is why its water is famously
+Dialogue: 0,0:03:29.31,0:03:31.10,Default,,0,0,0,,almost unrealistically blue.
+Dialogue: 0,0:03:31.44,0:03:33.13,Default,,0,0,0,,Wizard Island the cone rising from
+Dialogue: 0,0:03:33.14,0:03:34.62,Default,,0,0,0,,its western shore looks like a
+Dialogue: 0,0:03:34.60,0:03:36.76,Default,,0,0,0,,volcano inside a volcano rising out
+Dialogue: 0,0:03:36.77,0:03:37.30,Default,,0,0,0,,of a mirror.
+Dialogue: 0,0:03:38.21,0:03:38.77,Default,,0,0,0,,Fact eight.
+Dialogue: 0,0:03:39.11,0:03:40.74,Default,,0,0,0,,Florida is officially America's
+Dialogue: 0,0:03:40.75,0:03:41.49,Default,,0,0,0,,flattest state.
+Dialogue: 0,0:03:41.84,0:03:43.55,Default,,0,0,0,,Its highest point Britton Hill
+Dialogue: 0,0:03:43.88,0:03:44.90,Default,,0,0,0,,reaches just three hundred
+Dialogue: 0,0:03:44.91,0:03:46.54,Default,,0,0,0,,forty-five feet above sea level.
+Dialogue: 0,0:03:46.88,0:03:48.58,Default,,0,0,0,,That is lower than many skyscrapers
+Dialogue: 0,0:03:48.59,0:03:49.05,Default,,0,0,0,,are tall.
+Dialogue: 0,0:03:49.40,0:03:51.29,Default,,0,0,0,,Most of Florida sits barely above
+Dialogue: 0,0:03:51.31,0:03:52.98,Default,,0,0,0,,the ocean which is exactly why
+Dialogue: 0,0:03:52.99,0:03:54.81,Default,,0,0,0,,hurricanes and rising water worry it
+Dialogue: 0,0:03:54.82,0:03:55.49,Default,,0,0,0,,so much.
+Dialogue: 0,0:03:55.83,0:03:57.00,Default,,0,0,0,,A mountain in Florida would
+Dialogue: 0,0:03:57.04,0:03:58.51,Default,,0,0,0,,basically be a speed bump with
+Dialogue: 0,0:03:58.52,0:03:59.01,Default,,0,0,0,,ambition.
+Dialogue: 0,0:03:59.35,0:04:00.79,Default,,0,0,0,,The Sunshine State's tallest
+Dialogue: 0,0:04:00.80,0:04:02.71,Default,,0,0,0,,landmark is a gentle rise in a pine
+Dialogue: 0,0:04:02.72,0:04:03.27,Default,,0,0,0,,forest.
+Dialogue: 0,0:04:04.17,0:04:06.35,Default,,0,0,0,,Fact nine Nevada has more mountain
+Dialogue: 0,0:04:06.36,0:04:08.22,Default,,0,0,0,,ranges than any other American state
+Dialogue: 0,0:04:08.56,0:04:10.06,Default,,0,0,0,,Over one hundred fifty separate
+Dialogue: 0,0:04:10.07,0:04:11.97,Default,,0,0,0,,ranges rise from its desert basins
+Dialogue: 0,0:04:12.31,0:04:14.08,Default,,0,0,0,,People picture Nevada as one flat
+Dialogue: 0,0:04:14.10,0:04:15.94,Default,,0,0,0,,desert but the Great Basin is
+Dialogue: 0,0:04:15.96,0:04:17.98,Default,,0,0,0,,actually a long series of parallel
+Dialogue: 0,0:04:17.99,0:04:19.63,Default,,0,0,0,,ranges separated by valleys
+Dialogue: 0,0:04:19.97,0:04:21.95,Default,,0,0,0,,Geographers call it basin and range
+Dialogue: 0,0:04:21.96,0:04:24.34,Default,,0,0,0,,country And here is the twist Nevada
+Dialogue: 0,0:04:24.35,0:04:26.09,Default,,0,0,0,,averages only about ten inches of
+Dialogue: 0,0:04:26.10,0:04:27.83,Default,,0,0,0,,rain a year making it the driest
+Dialogue: 0,0:04:27.85,0:04:30.89,Default,,0,0,0,,state in the union Dry yes Flat
+Dialogue: 0,0:04:31.28,0:04:33.66,Default,,0,0,0,,absolutely not Drivers on US Highway
+Dialogue: 0,0:04:33.67,0:04:35.62,Default,,0,0,0,,50 cross range after range with
+Dialogue: 0,0:04:35.63,0:04:37.52,Default,,0,0,0,,barely a town between them on what
+Dialogue: 0,0:04:37.53,0:04:39.18,Default,,0,0,0,,locals call the Loneliest Road in
+Dialogue: 0,0:04:39.18,0:04:39.67,Default,,0,0,0,,America
+Dialogue: 0,0:04:40.57,0:04:41.16,Default,,0,0,0,,Fact ten.
+Dialogue: 0,0:04:41.50,0:04:43.39,Default,,0,0,0,,Hawaii is the only American state
+Dialogue: 0,0:04:43.40,0:04:45.05,Default,,0,0,0,,that ever had a king and queen
+Dialogue: 0,0:04:45.06,0:04:46.13,Default,,0,0,0,,ruling from a palace.
+Dialogue: 0,0:04:46.48,0:04:48.46,Default,,0,0,0,,Iolani Palace in Honolulu was the
+Dialogue: 0,0:04:48.47,0:04:50.46,Default,,0,0,0,,royal residence of King Kalakaua and
+Dialogue: 0,0:04:50.47,0:04:51.70,Default,,0,0,0,,Queen Liliuokalani.
+Dialogue: 0,0:04:52.04,0:04:53.46,Default,,0,0,0,,It was fitted with electric lights
+Dialogue: 0,0:04:53.47,0:04:55.47,Default,,0,0,0,,before many mainland homes had them.
+Dialogue: 0,0:04:55.82,0:04:57.23,Default,,0,0,0,,The monarchy ended in eighteen
+Dialogue: 0,0:04:57.24,0:04:58.89,Default,,0,0,0,,ninety-three but the palace still
+Dialogue: 0,0:04:58.91,0:05:00.53,Default,,0,0,0,,stands in downtown Honolulu.
+Dialogue: 0,0:05:00.87,0:05:02.91,Default,,0,0,0,,Royal architecture in America exists
+Dialogue: 0,0:05:02.93,0:05:05.01,Default,,0,0,0,,in exactly one place surrounded by
+Dialogue: 0,0:05:05.03,0:05:06.42,Default,,0,0,0,,palm trees and highways.
+Dialogue: 0,0:05:07.33,0:05:08.01,Default,,0,0,0,,Fact eleven.
+Dialogue: 0,0:05:08.35,0:05:09.95,Default,,0,0,0,,The longest cave system on Earth
+Dialogue: 0,0:05:09.96,0:05:11.37,Default,,0,0,0,,sits under ordinary Kentucky
+Dialogue: 0,0:05:11.38,0:05:12.05,Default,,0,0,0,,farmland.
+Dialogue: 0,0:05:12.39,0:05:14.10,Default,,0,0,0,,Mammoth Cave has over four hundred
+Dialogue: 0,0:05:14.11,0:05:15.97,Default,,0,0,0,,miles of mapped underground passages
+Dialogue: 0,0:05:16.18,0:05:17.86,Default,,0,0,0,,farther than the Colorado River runs
+Dialogue: 0,0:05:17.88,0:05:18.76,Default,,0,0,0,,through the Grand Canyon.
+Dialogue: 0,0:05:19.10,0:05:20.77,Default,,0,0,0,,New passages keep being discovered
+Dialogue: 0,0:05:20.78,0:05:22.71,Default,,0,0,0,,almost every year and scientists
+Dialogue: 0,0:05:22.72,0:05:24.29,Default,,0,0,0,,still cannot say where it all ends.
+Dialogue: 0,0:05:24.63,0:05:26.04,Default,,0,0,0,,Above ground it looks like rolling
+Dialogue: 0,0:05:26.05,0:05:27.30,Default,,0,0,0,,hills and farm fields.
+Dialogue: 0,0:05:27.64,0:05:29.48,Default,,0,0,0,,Below it an entire hidden river
+Dialogue: 0,0:05:29.49,0:05:31.28,Default,,0,0,0,,world flows in permanent darkness.
+Dialogue: 0,0:05:31.63,0:05:33.76,Default,,0,0,0,,Blind fish and cave salamanders live
+Dialogue: 0,0:05:33.77,0:05:35.38,Default,,0,0,0,,down there in ecosystems cut off
+Dialogue: 0,0:05:35.39,0:05:37.31,Default,,0,0,0,,from sunlight beneath fields and
+Dialogue: 0,0:05:37.32,0:05:38.64,Default,,0,0,0,,forests that look completely
+Dialogue: 0,0:05:38.65,0:05:39.16,Default,,0,0,0,,ordinary.
+Dialogue: 0,0:05:40.06,0:05:40.74,Default,,0,0,0,,Fact twelve.
+Dialogue: 0,0:05:41.08,0:05:42.84,Default,,0,0,0,,The United States shares the longest
+Dialogue: 0,0:05:42.85,0:05:44.29,Default,,0,0,0,,border on Earth between two
+Dialogue: 0,0:05:44.30,0:05:45.36,Default,,0,0,0,,countries with Canada.
+Dialogue: 0,0:05:45.70,0:05:47.33,Default,,0,0,0,,It stretches five thousand five
+Dialogue: 0,0:05:47.34,0:05:48.98,Default,,0,0,0,,hundred twenty-five miles across the
+Dialogue: 0,0:05:48.99,0:05:50.71,Default,,0,0,0,,continent including Alaska.
+Dialogue: 0,0:05:51.05,0:05:52.46,Default,,0,0,0,,Most of that line runs straight
+Dialogue: 0,0:05:52.48,0:05:54.33,Default,,0,0,0,,along an invisible angle of latitude
+Dialogue: 0,0:05:54.64,0:05:56.48,Default,,0,0,0,,cutting through forests lakes and
+Dialogue: 0,0:05:56.49,0:05:57.45,Default,,0,0,0,,prairie farmland.
+Dialogue: 0,0:05:57.79,0:05:58.86,Default,,0,0,0,,In the east it winds through the
+Dialogue: 0,0:05:58.86,0:05:59.58,Default,,0,0,0,,Great Lakes.
+Dialogue: 0,0:05:59.92,0:06:02.14,Default,,0,0,0,,Peaceful undefended and almost nine
+Dialogue: 0,0:06:02.15,0:06:04.27,Default,,0,0,0,,thousand kilometers long the longest
+Dialogue: 0,0:06:04.29,0:06:06.16,Default,,0,0,0,,single handshake between two nations
+Dialogue: 0,0:06:06.17,0:06:06.73,Default,,0,0,0,,on the planet.
+Dialogue: 0,0:06:07.63,0:06:08.86,Default,,0,0,0,,So which of these twelve facts
+Dialogue: 0,0:06:08.88,0:06:10.47,Default,,0,0,0,,changed how you see your own country?
+Dialogue: 0,0:06:10.81,0:06:12.83,Default,,0,0,0,,Alaska's coastline pancake-flat
+Dialogue: 0,0:06:12.85,0:06:15.17,Default,,0,0,0,,Kansas or a royal palace in Honolulu?
+Dialogue: 0,0:06:15.51,0:06:17.23,Default,,0,0,0,,Tell me in the comments subscribe to
+Dialogue: 0,0:06:17.22,0:06:19.07,Default,,0,0,0,,FactBlast and come back tomorrow
+Dialogue: 0,0:06:19.32,0:06:21.11,Default,,0,0,0,,because America is stranger on a map
+Dialogue: 0,0:06:21.12,0:06:22.47,Default,,0,0,0,,than anyone taught you in school.
